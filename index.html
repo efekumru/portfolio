@@ -248,17 +248,17 @@ footer{
 <!-- HERO -->
 <section class="hero">
   <div class="hero-inner">
-    <div class="hero-tag"><span class="dot"></span> Open to ML/AI Roles</div>
+    <div class="hero-tag"><span class="dot"></span> Open to SWE / ML Roles</div>
     <h1>I build <span class="gradient">software &amp; ML systems</span> for financial markets.</h1>
     <p class="hero-desc">
       Software engineer building AI agent systems at xAI and data-driven trading tools at QNB Invest. 
-      CS student at Sabancı University with a focus on algorithmic trading, applied ML, 
+      CS student at Sabanci University with a focus on algorithmic trading, applied ML, 
       and full-stack development.
     </p>
     <div class="hero-links">
       <a href="https://github.com/efekumru" class="btn btn-primary">↗ GitHub</a>
       <a href="https://linkedin.com/in/efekumru" class="btn btn-ghost">LinkedIn</a>
-      <a href="/cdn-cgi/l/email-protection#036665662d68766e717643706261626d606a766d6a752d666776" class="btn btn-ghost">Email</a>
+      <a href="mailto:efe.kumru@sabanciuniv.edu" class="btn btn-ghost">Email</a>
     </div>
   </div>
 </section>
@@ -345,8 +345,6 @@ footer{
         <a href="https://github.com/efekumru/market-regime-detector" class="project-link">View on GitHub →</a>
       </div>
 
-      
-
     </div>
   </div>
 </section>
@@ -358,16 +356,14 @@ footer{
     <h2 class="section-title">What I work with</h2>
     <div class="skills-grid">
       <div class="skill-group fade-in">
-        <div class="skill-group-title">ML / AI</div>
+        <div class="skill-group-title">ML / Data</div>
         <div class="skill-items">
-          <span class="skill-item">PyTorch</span>
-          <span class="skill-item">Transformers</span>
           <span class="skill-item">scikit-learn</span>
           <span class="skill-item">XGBoost</span>
-          <span class="skill-item">FAISS</span>
-          <span class="skill-item">LangChain</span>
-          <span class="skill-item">Quantization</span>
-          <span class="skill-item">RAG</span>
+          <span class="skill-item">Pandas</span>
+          <span class="skill-item">NumPy</span>
+          <span class="skill-item">Matplotlib</span>
+          <span class="skill-item">hmmlearn</span>
         </div>
       </div>
       <div class="skill-group fade-in">
@@ -378,17 +374,17 @@ footer{
           <span class="skill-item">JavaScript</span>
           <span class="skill-item">TypeScript</span>
           <span class="skill-item">Pine Script</span>
+          <span class="skill-item">MQL4</span>
         </div>
       </div>
       <div class="skill-group fade-in">
-        <div class="skill-group-title">Data & Infra</div>
+        <div class="skill-group-title">Tools & Infra</div>
         <div class="skill-items">
-          <span class="skill-item">NumPy</span>
-          <span class="skill-item">Pandas</span>
-          <span class="skill-item">Matplotlib</span>
+          <span class="skill-item">Git</span>
           <span class="skill-item">Docker</span>
           <span class="skill-item">Linux</span>
-          <span class="skill-item">Git</span>
+          <span class="skill-item">MetaTrader</span>
+          <span class="skill-item">Jupyter</span>
         </div>
       </div>
       <div class="skill-group fade-in">
@@ -411,7 +407,7 @@ footer{
     <h2 class="section-title">Where I studied</h2>
     <div class="edu-grid">
       <div class="edu-card fade-in">
-        <div class="edu-school">Sabancı University</div>
+        <div class="edu-school">Sabanci University</div>
         <div class="edu-degree">B.Sc. Computer Science & Engineering</div>
         <div class="edu-date">Expected 2027</div>
         <div class="edu-detail">Concentration in Machine Learning, AI, and Algorithms. Coursework: ML, Data Science, AI, Computational Methods, Financial Analytics.</div>
@@ -432,10 +428,10 @@ footer{
     <div class="section-label">// contact</div>
     <h2 class="section-title">Let's connect</h2>
     <div class="contact-grid">
-      <a href="/cdn-cgi/l/email-protection#234645460d48564e515663504241424d404a564d4a550d464756" class="contact-item">
+      <a href="mailto:efe.kumru@sabanciuniv.edu" class="contact-item">
         <div>
           <div class="contact-label">Email</div>
-          <div class="contact-value"><span class="__cf_email__" data-cfemail="4a2f2c2f64213f27383f0a392b282b2429233f24233c642f2e3f">[email&#160;protected]</span></div>
+          <div class="contact-value">efe.kumru@sabanciuniv.edu</div>
         </div>
       </a>
       <a href="https://github.com/efekumru" class="contact-item">
@@ -464,6 +460,17 @@ footer{
   © 2026 Efe Kumru · Built with care
 </footer>
 
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+<script>
 // Intersection Observer for fade-in animations
-const observer = new Intersecti
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
